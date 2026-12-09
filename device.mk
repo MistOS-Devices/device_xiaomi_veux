@@ -116,6 +116,12 @@ PRODUCT_COPY_FILES += \
 # Dolby
 $(call inherit-product, hardware/dolby/dolby.mk)
 
+# Dolby 32-bit effect libs (veux's audio effect HAL is 32-bit)
+PRODUCT_PACKAGES += \
+    dolby_libhwdap_32 \
+    dolby_libdapparamstorage_32 \
+    dolby_dms_client_32
+
 # DRM
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
