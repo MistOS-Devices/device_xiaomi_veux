@@ -29,6 +29,11 @@ TARGET_SCREEN_WIDTH := 1080
 # Lunaris specific properties
 LUNARIS_MAINTAINER := Spidey
 LUNARIS_BUILD_TYPE := COMMUNITY
+
+# Signing keys (optional private key set, so COMMUNITY builds are signed too)
+ifneq ($(wildcard vendor/lunaris-priv/keys/keys.mk),)
+    $(call inherit-product, vendor/lunaris-priv/keys/keys.mk)
+endif
 WITH_BCR := true
 WITH_GMS := true
 TARGET_DISABLE_EPPE := true
