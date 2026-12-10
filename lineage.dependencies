@@ -1,0 +1,30 @@
+[
+    {
+        "repository": "MistOS-Devices/vendor_xiaomi_veux",
+        "target_path": "vendor/xiaomi/veux",
+        "branch": "seventeen"
+    },
+    {
+        "repository": "MistOS-Devices/kernel_xiaomi_sm6375",
+        "target_path": "kernel/xiaomi/sm6375",
+        "branch": "ksu"
+    },
+    {
+        "repository": "spidey-t/vendor_xiaomi_miuicamera-veux",
+        "target_path": "vendor/xiaomi/miuicamera-veux",
+        "remote": "github",
+        "branch": "main"
+    },
+    {
+        "repository": "Ghosuto/hardware_dolby",
+        "target_path": "hardware/dolby",
+        "remote": "github",
+        "branch": "16"
+    },
+    {
+        "repository": "LineageOS/android_hardware_xiaomi",
+        "target_path": "hardware/xiaomi",
+        "remote": "github",
+        "branch": "lineage-23.2"
+    }
+]
