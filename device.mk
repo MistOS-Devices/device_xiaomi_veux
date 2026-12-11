@@ -436,7 +436,7 @@ PRODUCT_PACKAGES += \
 
 TARGET_ENABLE_BLUR := true
 MISTOS_MAINTAINER := Spidey
-WITH_GMS := true
+# WITH_GMS := true
 
 # Inherit from proprietary targets
 $(call inherit-product, vendor/xiaomi/veux/veux-vendor.mk)
